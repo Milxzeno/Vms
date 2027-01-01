@@ -1,0 +1,13 @@
+[package]
+name = "localvm_vmm_ctl"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust virtualization probe and VMM process supervision crate for LocalVM"
+
+[lib]
+name = "localvm_vmm_ctl"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
+libc = "0.2"
+jni = { version = "0.21", default-features = false }
